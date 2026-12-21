@@ -2,11 +2,11 @@ cask "litescape" do
   arch arm: "arm64", intel: "x86_64"
   platform_suffix = on_system_conditional macos: "mac-universal.dmg", linux: "linux-#{arch}.AppImage"
 
-  version "0.5.0"
-  sha256 arm:          "332917b954ba42dc23d06e90c4a9876a9930febee86eeb1eb6f633cfc5ab4f69",
-         intel:        "332917b954ba42dc23d06e90c4a9876a9930febee86eeb1eb6f633cfc5ab4f69",
-         arm64_linux:  "b8a25ee4f2da962029e6a5ffadbc99dc4a0ed24cb2125a6697ce3059b953f432",
-         x86_64_linux: "2c22eb3151c3c88c06a4e395c13bfeef17d4de50df63cf042ab7a974d844a433"
+  version "0.6.0"
+  sha256 arm:          "ae33044f8ea5561f2567d2c0a6926d908d6359f5f6f9efdd7b0fb8090f5938a7",
+         intel:        "ae33044f8ea5561f2567d2c0a6926d908d6359f5f6f9efdd7b0fb8090f5938a7",
+         arm64_linux:  "becced3fc649005a3095be9d56a5d2d00b58e5417fe7054920e8c6870f6a4671",
+         x86_64_linux: "9c01df1544deb0455fa7de888279777feb553843eaddca718cfcd62593fe7801"
 
   on_macos do
     app "Litescape.app"
