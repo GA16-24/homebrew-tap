@@ -2,13 +2,14 @@ cask "litescape" do
   arch arm: "arm64", intel: "x86_64"
   platform_suffix = on_system_conditional macos: "mac-universal.dmg", linux: "linux-#{arch}.AppImage"
 
-  version "0.6.1"
-  sha256 arm:          "7507c83963158fd79ec86e6828f1ac56dcc0d6088d6093a333bd8b7f35add2a7",
-         intel:        "7507c83963158fd79ec86e6828f1ac56dcc0d6088d6093a333bd8b7f35add2a7",
-         arm64_linux:  "9af127db7e5965b4fdde7ff3cbc1443ebe169f075dd56b82f6d631a022d4dd56",
-         x86_64_linux: "9a44b41e02c05b2394555fcc5d9a33059a93c33b235c16fb55d1626889bb3485"
+  version "0.6.2"
+  sha256 arm:          "44db0f42e386dbe314ae9182824e03bc2262dcb2795d9c33b371580c6dd13d83",
+         intel:        "44db0f42e386dbe314ae9182824e03bc2262dcb2795d9c33b371580c6dd13d83",
+         arm64_linux:  "8773847f48297fa62ff3a36e769a1d31e46915e8851afc45c8aba7c3a7335b52",
+         x86_64_linux: "2be7f99928ea88df22a6ebde51e9974937f273af48aec4b60b7268d31f7e775e"
 
   on_macos do
+    auto_updates true
     app "Litescape.app"
 
     # shortcut: the app is only ad-hoc signed, so Gatekeeper would block it; drop this once it is notarized.
